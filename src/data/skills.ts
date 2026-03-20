@@ -17,62 +17,30 @@ import {
   SiRubyonrails,
   SiSass,
   SiTailwindcss,
+  IconType,
+  SiR,
+  SiPython,
+  SiGit,
+  SiGithub,
+  SiApachespark,
+  // SiQuarto,
+  SiLatex,
 } from '@icons-pack/react-simple-icons'
 
 const SKILLS: { field: string; skills: { skill: string; icon: IconType }[] }[] =
   [
     {
-      field: 'Frontend',
+      field: 'Statistical Computing',
       skills: [
+        { skill: 'R', icon: SiR },
+        { skill: 'Python', icon: SiPython },
+        { skill: 'Git', icon: SiGit },
+        { skill: 'Github', icon: SiGithub },
+        { skill: 'Apachespark', icon: SiApachespark },
         { skill: 'html', icon: SiHtml5 },
-        { skill: 'css', icon: SiCss3 },
-        { skill: 'javascript', icon: SiJavascript },
-        { skill: 'react', icon: SiReact },
-        { skill: 'sass', icon: SiSass },
-        { skill: 'tailwind', icon: SiTailwindcss },
-        { skill: 'nextjs', icon: SiNextdotjs },
-        { skill: 'astro', icon: SiAstro },
-        {
-          skill: 'bootstrap',
-          icon: SiBootstrap,
-        },
-      ],
-    },
-    {
-      field: 'Backend',
-      skills: [
-        {
-          skill: 'nodejs',
-          icon: SiNodedotjs,
-        },
-        {
-          skill: 'ruby on rails',
-          icon: SiRubyonrails,
-        },
-        {
-          skill: 'redis',
-          icon: SiRedis,
-        },
-        {
-          skill: 'postgresql',
-          icon: SiPostgresql,
-        },
-        {
-          skill: 'mongodb',
-          icon: SiMongodb,
-        },
-        {
-          skill: 'mysql',
-          icon: SiMysql,
-        },
-        {
-          skill: 'nginx',
-          icon: SiNginx,
-        },
-        {
-          skill: 'docker',
-          icon: SiDocker,
-        },
+        // { skill: 'Quarto', icon: SiQuarto },
+        { skill: 'LaTeX', icon: SiLatex },
+        {skill: 'bootstrap', icon: SiBootstrap },
       ],
     },
   ]

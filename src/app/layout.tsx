@@ -8,7 +8,8 @@ import { ThemeProvider } from '@/components/theme-provider'
 const montserrat = Montserrat({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'John Doe',
+  title: 'Joao Malato',
+  description: 'Postdoctoral researcher at GIMM'
 }
 
 export default function RootLayout({

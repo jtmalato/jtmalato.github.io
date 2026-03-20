@@ -6,28 +6,28 @@ const PROJECTS: {
   liveLink: string
 }[] = [
   {
-    name: 'Project 1',
+    name: 'LongCRISIS',
     description: 'Lorem ipsum dolor sit amet',
     liveLink: 'https://google.com',
     previewImage: '/project1.png',
     repoUrl: 'https://github.com',
   },
   {
-    name: 'Project 2',
+    name: 'COVID-19 vaccine effectiveness · NEJM',
     description: 'Lorem ipsum dolor sit amet',
     liveLink: 'https://google.com',
     previewImage: '/project2.png',
     repoUrl: 'https://github.com',
   },
   {
-    name: 'Project 3',
+    name: 'ME/CFS patient stratification · SPE 2025',
     description: 'Lorem ipsum dolor sit amet',
     liveLink: 'https://google.com',
     previewImage: '/project3.png',
     repoUrl: 'https://github.com',
   },
   {
-    name: 'Project 4',
+    name: 'Hybrid immunity in immunocompromised populations',
     description: 'Lorem ipsum dolor sit amet',
     liveLink: 'https://google.com',
     previewImage: '/project4.png',

@@ -6,12 +6,20 @@ const PAST_ROLES: {
   endDate: string
 }[] = [
   {
-    company: 'ACME Solutions',
-    role: 'CEO',
+    company: 'Gulbenkian Institute for Molecular Medicine',
+    role: 'Principal Investigator',
     description:
-      'Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam vel hic aspernatur molestiae exercitationem rerum reiciendis mollitia magnam harum ipsum?',
-    startDate: 'March 2023',
+      'Title: LongCRISIS (Evaluating Long Covid Risk in Immunocompromised Subpopulations) \\\\ FCT Exploratory Grant reference 2024.17102.PEX \\\\ doi: https://doi.org/10.54499/2024.17102.PEX \\\\ First independent research project.',
+    startDate: 'November 2025',
     endDate: 'Now',
+  },
+  {
+    company: 'Gulbenkian Institute for Molecular Medicine',
+    role: 'Postdoctoral Researcher',
+    description:
+      'END-VOC.',
+    startDate: 'May 2024',
+    endDate: 'October 2025',
   },
   {
     company: 'Google',

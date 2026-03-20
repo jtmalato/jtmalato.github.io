@@ -37,14 +37,14 @@ export default function Work() {
                     href={project.liveLink}
                     target="_blank"
                   >
-                    Visit
+                    Paper / Project
                   </a>
                   <a
                     className="border-border bg-secondary-background text-foreground shadow-shadow rounded-base font-base hover:translate-x-boxShadowX hover:translate-y-boxShadowY cursor-pointer border-2 px-4 py-2 text-center text-sm transition-all hover:shadow-none sm:text-base"
                     href={project.repoUrl}
                     target="_blank"
                   >
-                    Github
+                    Code
                   </a>
                 </div>
               </div>

@@ -1,28 +1,49 @@
 import {
   IconType,
-  SiGithub,
   SiGmail,
+  SiGithub,
   SiLinkedin,
-  SiMedium,
+  SiOrcid,
+  SiX,
+  SiGooglescholar,
+  SiLoop,
 } from '@icons-pack/react-simple-icons'
 
 export default function Links() {
   const links: { icon: IconType; href: string }[] = [
     {
       icon: SiGmail,
-      href: 'mailto:johndoe@gmail.com',
+      href: 'mailto:joao.malato@gimm.pt',
     },
     {
       icon: SiGithub,
-      href: 'https://github.com/johndoe',
+      href: 'https://github.com/jtmalato',
+      label: 'GitHub'
     },
     {
       icon: SiLinkedin,
-      href: 'https://www.linkedin.com/in/johndoe/',
+      href: 'https://www.linkedin.com/in/jtmalato/',
+      label: 'LinkedIn',
     },
     {
-      icon: SiMedium,
-      href: 'https://medium.com/@johndoe',
+      icon: SiX,
+      href: 'https://x.com/jtmalato',
+      label: 'X',
+    },
+    {
+      icon: SiGooglescholar,
+      href: 'https://scholar.google.com/citations?user=KhsNJhcAAAAJ&hl=pt-PT',
+      label: 'GoogleScholar'
+    },
+    {
+      icon: SiOrcid,
+      href: 'https://orcid.org/0000-0003-4389-1483',
+      label: 'ORCID',
+    },
+    {
+      icon: SiLoop,
+      href: 'https://x.com/jtmalato',
+      label: 'Loop',
     },
   ]
 
